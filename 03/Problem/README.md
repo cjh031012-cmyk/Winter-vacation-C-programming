@@ -90,7 +90,7 @@ int main(void)
 # 실행 결과
 <img width="1104" height="139" alt="image" src="https://github.com/user-attachments/assets/f18b087f-8b85-4fb1-a71f-1ecff93f9d52" />
 
-# 문제 
+# 문제 5번
 ```
 #include<stdio.h>
 int main(void)
