@@ -8,6 +8,6 @@ int main(void)
 		return 1;
 	}
 	result = ~num + 0x1;
-	printf("입력한 정수의 음수값은: %d", result);
+	printf("입력한 정수의 부호를 바꾼 값은: %d", result);
 	return 0;
 }
